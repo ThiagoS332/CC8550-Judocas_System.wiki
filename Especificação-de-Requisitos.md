@@ -69,7 +69,7 @@ Apesar do time de desenvolvedores ter familiaridade com Java, existe o fato de n
 
 
 ## 4.2 Atores 
-| Nome do Ator | Descrição |
+| **Nome do Ator** | **Descrição **|
 |--------------|-----------|
 | Secretário | Responsável pela utilização direta do sistema, cadastrando aluno, professores, entidades e emitindo carteira de filiados. |
 | Professor | Informa seus dados para que o Secretário possa cadastrá-lo e recebe a carteira de filiado gerada pelo sistema. |
@@ -87,10 +87,45 @@ Esta pessoa não irá interagir diretamente com o sistema. É responsável por i
 
 
 ## 4.3 Casos de Uso 
-| Nome do Caso de Uso | Prioridade | Nº | Descrição |
+| **Nome do Caso de Uso** | **Prioridade **| **Nº** | **Descrição **|
 |---------------------|------------|----|-----------|
 | Adicionar Aluno | E | 1 | Este caso de uso permite ao Secretário adicionar um novo aluno no sistema  |
 | Atualizar Aluno | E | 2 | Este caso de uso permite ao Secretário atualizar os dados de um aluno |
 | Apagar Aluno | E | 3 | Este caso de uso permite ao Secretário apagar do sistema o registro de um aluno |
 | Buscar Aluno | E | 4 | Este caso de uso permite ao Secretário buscar dados de alunos a partir de seu número de registro |
 | Adicionar Professor | E | 5 | Este caso de uso permite ao Secretário adicionar um novo professor no sistema |
+| Atualizar Professor | E | 6 | Este caso de uso permite ao Secretário atualizar os dados de um professor |
+| Apagar Professor | E | 7 | Este caso de uso permite ao Secretário apagar do sistema o registro de um professor |
+| Buscar Professor | E | 8 | Este caso de uso permite ao Secretário buscar dados de professor a partir de seu número de registro |
+| Adicionar Entidade | E | 9 | Este caso de uso permite ao Secretário adicionar uma nova entidade no sistema |
+| Atualizar Entidade | E | 10 | Este caso de uso permite ao Secretário atualizar os dados de uma entidade |
+| Apagar Entidade | E | 11 | Este caso de uso permite ao Secretário apagar do sistema o registro de uma entidade |
+| Buscar Entidade | E | 12 | Este caso de uso permite ao Secretário buscar dados de uma entidade a partir de seu CNPJ |
+| Emitir Relatórios | E | 13 | Permite emitir relatórios referentes a Alunos, Professores e Entidades   |
+| Emitir de Carteira de Filiado | E | 14 | Permite emissão de primeira ou segunda via da carteira de filiado(Professor ou Aluno) |
+| Relatório de aniversariantes do mês  | E | 15 | Permite a emissão de relatório do filiados que aniversariam no mês corrente  |
+
+
+## 4.4 Aplicações 
+| **Nome da Aplicação** |   **Descrição**  |
+| | **Casos de Uso** |
+| --------------------- | ---------------- |
+| FPIJ-App | Aplicação desktop para gerenciar as  transações de inserção, edição, busca e deleção de Filiados e Entidades |
+|| Utiliza os Casos de Uso: E1, E2, E3, E4, E5, E6, E7, E8, E9, E10, E11, E12, H13, H14, H15 |
+
+
+## 4.5 Requisitos detalhados de Casos de Uso
+### 4.5.1 FPIJ-App – Requisitos
+Esta seção lista todos os requisitos detalhados para FPIJ-App
+| **Cód. do Requisito** | **Descrição**                                                                       |
+| --------------------- | ----------------------------------------------------------------------------------- |
+| E1-1                  | O Sistema deve permitir ao Secretário inserir, buscar, editar e deletar Alunos      |
+| E2-1                  | O Sistema deve permitir ao Secretário inserir, buscar, editar e deletar Professores |
+| E3-1                  | O Sistema deve permitir ao Secretário inserir, buscar, editar e deletar Entidades   |
+
+***
+
+# 5. Requisitos Não-Funcionais
+Este Sistema não demanda grande capacidade de processamento
+
+
