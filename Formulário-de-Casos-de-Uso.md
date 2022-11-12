@@ -1,4 +1,4 @@
-# Formulário de Casos de Uso
+# 1. Adicionar Aluno
 
 | **Caso de Uso** | **E1 - Adicionar Aluno** |
 | --------------- | ------------------------ |
@@ -17,6 +17,8 @@
 ***
 
 
+# 2. Buscar Aluno
+
 | **Caso de Uso** | **E2 - Buscar Aluno** |
 | --------------- | --------------------- |
 | Descrição | Pesquisa por alunos cadastrados no sistema |
@@ -34,6 +36,8 @@
 ***
 
 
+# 3. Atualizar Aluno
+
 | **Caso de Uso** | **E3 – Atualizar Aluno** |
 | --------------- | ------------------------ |
 | Descrição | Atualiza os dados pessoais de um aluno previamente cadastrado no sistema. |
@@ -49,6 +53,9 @@
 
 
 ***
+
+
+# 4. Adicionar Professor
 
 | **Caso de Uso** | **E4 – Adicionar Professor** |
 | --------------- | ------------------------ |
@@ -67,6 +74,8 @@
 ***
 
 
+# 5. Buscar Professor
+
 | **Caso de Uso** | **E5 – Buscar Professor** |
 | --------------- | ------------------------- |
 | Descrição | Pesquisa por professores cadastrados no sistema |
@@ -83,6 +92,8 @@
 
 ***
 
+
+# 6. Atualizar Professor
 
 | **Caso de Uso** | **E6 – Atualizar Professor** |
 | --------------- | ------------------------ |
@@ -101,6 +112,8 @@
 ***
 
 
+# 7. Atualizar Professor
+
 | **Caso de Uso** | **E7 – Atualizar Professor** |
 | --------------- | ------------------------ |
 | Descrição | Registra uma Entidade no sistema |
@@ -118,6 +131,8 @@
 ***
 
 
+# 8. Buscar Entidade
+
 | **Caso de Uso** | **E8 – Buscar Entidade** |
 | --------------- | ------------------------ |
 | Descrição | Pesquisa por entidades cadastradas no sistema |
@@ -134,6 +149,8 @@
 
 ***
 
+
+# 9. Atualizar Entidade
 
 | **Caso de Uso** | **E9 – Atualizar Entidade** |
 | --------------- | --------------------------- |
