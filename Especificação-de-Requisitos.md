@@ -59,9 +59,9 @@ Apesar do time de desenvolvedores ter familiaridade com Java, existe o fato de n
 
 ## 4.1 Funcionalidades Principais 
 ### 4.1.1 Características Essenciais 
-* Cadastro de Alunos (Inserção, Atualização e Busca) 
-* Cadastro de Professores (Inserção, Atualização e Busca) 
-* Cadastro de Entidades (Inserção, Atualização e Busca) 
+* Cadastro de Alunos (Inserção, Atualização, Busca e Deleção) 
+* Cadastro de Professores (Inserção, Atualização, Busca e Deleção) 
+* Cadastro de Entidades (Inserção, Atualização, Busca e Deleção) 
 
 ### 4.1.2 Características de Alto Valor 
 * Emissão de relatórios de Alunos, Entidades e Professores 
