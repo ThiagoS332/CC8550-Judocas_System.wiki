@@ -70,7 +70,7 @@ Apesar do time de desenvolvedores ter familiaridade com Java, existe o fato de n
 
 
 ## 4.2 Atores 
-| **Nome do Ator** | **Descrição ** |
+| **Nome do Ator** | **Descrição** |
 |------------------|----------------|
 | Secretário | Responsável pela utilização direta do sistema, cadastrando aluno, professores, entidades e emitindo carteira de filiados. |
 | Professor | Informa seus dados para que o Secretário possa cadastrá-lo e recebe a carteira de filiado gerada pelo sistema. |
@@ -88,20 +88,23 @@ Esta pessoa não irá interagir diretamente com o sistema. É responsável por i
 
 
 ## 4.3 Casos de Uso 
-| **Nome do Caso de Uso** | **Prioridade **| **Nº** | **Descrição **|
+| **Nome do Caso de Uso** | **Prioridade ** | **Nº** | **Descrição ** |
 |---------------------|------------|----|-----------|
 | Adicionar Aluno | E | 1 | Este caso de uso permite ao Secretário adicionar um novo aluno no sistema  |
 | Atualizar Aluno | E | 2 | Este caso de uso permite ao Secretário atualizar os dados de um aluno |
 | Buscar Aluno | E | 3 | Este caso de uso permite ao Secretário buscar dados de alunos a partir de seu número de registro |
-| Adicionar Professor | E | 4 | Este caso de uso permite ao Secretário adicionar um novo professor no sistema |
-| Atualizar Professor | E | 5 | Este caso de uso permite ao Secretário atualizar os dados de um professor |
-| Buscar Professor | E | 6 | Este caso de uso permite ao Secretário buscar dados de professor a partir de seu número de registro |
-| Adicionar Entidade | E | 7 | Este caso de uso permite ao Secretário adicionar uma nova entidade no sistema |
-| Atualizar Entidade | E | 8 | Este caso de uso permite ao Secretário atualizar os dados de uma entidade |
-| Buscar Entidade | E | 9 | Este caso de uso permite ao Secretário buscar dados de uma entidade a partir de seu CNPJ |
-| Emitir Relatórios | E | 10 | Permite emitir relatórios referentes a Alunos, Professores e Entidades   |
-| Emitir de Carteira de Filiado | E | 11 | Permite emissão de primeira ou segunda via da carteira de filiado(Professor ou Aluno) |
-| Relatório de aniversariantes do mês  | E | 12 | Permite a emissão de relatório do filiados que aniversariam no mês corrente  |
+| Deletar Aluno | E | 4 | Esta caso de uso permite ao Secretário deletar um aluno após busca-lo pelo seu nome ou número de registro |
+| Adicionar Professor | E | 5 | Este caso de uso permite ao Secretário adicionar um novo professor no sistema |
+| Atualizar Professor | E | 6 | Este caso de uso permite ao Secretário atualizar os dados de um professor |
+| Buscar Professor | E | 7 | Este caso de uso permite ao Secretário buscar dados de professor a partir de seu número de registro |
+| Deletar Professor | E | 8 | Esta caso de uso permite ao Secretário deletar um professor após busca-lo pelo seu nome ou número de registro |
+| Adicionar Entidade | E | 9 | Este caso de uso permite ao Secretário adicionar uma nova entidade no sistema |
+| Atualizar Entidade | E | 10 | Este caso de uso permite ao Secretário atualizar os dados de uma entidade |
+| Buscar Entidade | E | 11 | Este caso de uso permite ao Secretário buscar dados de uma entidade a partir de seu CNPJ |
+| Deletar Entidade | E | 12 | Esta caso de uso permite ao Secretário deletar uma entidade após busca-la pelo seu nome ou CNPJ |
+| Emitir Relatórios | H | 13 | Permite emitir relatórios referentes a Alunos, Professores e Entidades |
+| Emitir de Carteira de Filiado | H | 14 | Permite emissão de primeira ou segunda via da carteira de filiado(Professor ou Aluno) |
+| Relatório de aniversariantes do mês  | H | 15 | Permite a emissão de relatório do filiados que aniversariam no mês corrente  |
 
 
 ## 4.4 Aplicações 
@@ -123,26 +126,38 @@ Esta seção lista todos os requisitos detalhados para FPIJ-App
 | E2-2 | O Sistema deve obter os dados de alunos através de busca (Requisito E3) |
 | E3-1 | O Sistema deve permitir ao Secretário buscar dados de alunos a partir de seu número de registro da federação ou através de seu nome |
 | E3-2 | O Sistema deve retornar uma lista com todos os alunos cadastrados, caso os campos de número de registro e nome de aluno estejam vazios |
-| E4-1 | O Sistema deve permitir ao Secretário inserir professores a partir de dados cadastrais fornecidos por estes |
-| E4-2 | Caso o professor já esteja cadastrado como aluno, o Sistema deve buscar os dados deste aluno e popular o formulário de cadastro do professor |
-| E4-3 | O Sistema deve permitir ao Secretário adicionar entidades relacionadas a este professor (as entidades devem ser previamente cadastradas – Requisito E-7) |
-| E4-4 | No ato do cadastro o sistema deve gerar o número de registro deste Professor na federação |
-| E4-5 | Após o cadastro de novo professor o Sistema deve emitir a carteira de filiado deste (Requisito E-11) |
-| E5-1 | O Sistema deve permitir ao Secretário atualizar os dados de professores cadastrados no sistema |
-| E5-2 | O Sistema deve obter os dados de professores através de busca (Requisito E6) |
-| E6-1 | O Sistema deve permitir ao Secretário buscar dados de professores a partir de seu número de registro da federação ou através de seu nome |
-| E6-2 | O Sistema deve retornar uma lista com todos os professores cadastrados, caso os campos de número de registro e nome de professor estejam vazios |
-| E7-1 | O Sistema deve permitir ao Secretário inserir entidades que serão mostradas nas telas de alunos e professores (Requisitos E1 e E4) |
-| E8-1 | O Sistema deve permitir ao Secretário atualizar os dados de entidades cadastradas no sistema |
-| E8-2 | O Sistema deve obter os dados de entidades através de busca (Requisito E9) |
-| E9-1 | O Sistema deve permitir ao Secretário buscar dados de entidades através do nome da entidade |
-| E9-2 | Caso o Secretário não forneça um nome no campo de busca, o Sistema deve retornar todas as entidades cadastradas |
-| E10-1 | O Sistema deve permitir ao Secretário visualizar e imprimir relatórios de alunos, professores e entidades cadastrados no sistema |
-| E12-1 | O Sistema deve emitir a carteira de filiado após o cadastro (Requisitos E1 e E4) |
-| E12-2 | O Sistema deve emitir outras vias da carteira de filiado, caso o filiado solicite |
-| E12-3 | Somente serão emitidas outras vias da carteira de filiado em casos onde se comprove a perda, roubo ou ilegibilidade dos dados |
-| H13-1 | Permite a emissão de lista do filiados que fazem aniversário no mês corrente |
-| H13-2 | O Secretário pode também escolher o mês, do qual deseja obter a lista de aniversariantes |
+| E4-1 | O Sistema deve permitir ao Secretário buscar dados de alunos a partir de seu número de registro da federação ou através de seu nome |
+| E4-2 | O Sistema deve retornar uma lista com todos os alunos cadastrados, caso os campos de número de registro e nome de aluno estejam vazios |
+| E4-3 | O Secretário seleciona o aluno que deseja deletar e clica no botão deletar |
+| E4-4 | O Sistema deve abrir uma tela para que o Secretário confirme a deleção do aluno |
+| E5-1 | O Sistema deve permitir ao Secretário inserir professores a partir de dados cadastrais fornecidos por estes |
+| E5-2 | Caso o professor já esteja cadastrado como aluno, o Sistema deve buscar os dados deste aluno e popular o formulário de cadastro do professor |
+| E5-3 | O Sistema deve permitir ao Secretário adicionar entidades relacionadas a este professor (as entidades devem ser previamente cadastradas – Requisito E-7) |
+| E5-4 | No ato do cadastro o sistema deve gerar o número de registro deste Professor na federação |
+| E5-5 | Após o cadastro de novo professor o Sistema deve emitir a carteira de filiado deste (Requisito E-11) |
+| E6-1 | O Sistema deve permitir ao Secretário atualizar os dados de professores cadastrados no sistema |
+| E6-2 | O Sistema deve obter os dados de professores através de busca (Requisito E6) |
+| E7-1 | O Sistema deve permitir ao Secretário buscar dados de professores a partir de seu número de registro da federação ou através de seu nome |
+| E7-2 | O Sistema deve retornar uma lista com todos os professores cadastrados, caso os campos de número de registro e nome de professor estejam vazios |
+| E8-1 | O Sistema deve permitir ao Secretário buscar dados de professores a partir de seu número de registro da federação ou através de seu nome |
+| E8-2 | O Sistema deve retornar uma lista com todos os professores cadastrados, caso os campos de número de registro e nome de professor estejam vazios |
+| E8-3 | O Secretário seleciona o professor que deseja deletar e clica no botão deletar |
+| E8-4 | O Sistema deve abrir uma tela para que o Secretário confirme a deleção do professor |
+| E9-1 | O Sistema deve permitir ao Secretário inserir entidades que serão mostradas nas telas de alunos e professores (Requisitos E1 e E4) |
+| E10-1 | O Sistema deve permitir ao Secretário atualizar os dados de entidades cadastradas no sistema |
+| E10-2 | O Sistema deve obter os dados de entidades através de busca (Requisito E9) |
+| E11-1 | O Sistema deve permitir ao Secretário buscar dados de entidades através do nome da entidade |
+| E11-2 | Caso o Secretário não forneça um nome no campo de busca, o Sistema deve retornar todas as entidades cadastradas |
+| E12-1 | O Sistema deve permitir ao Secretário buscar dados de entidades através do nome da entidade |
+| E12-2 | Caso o Secretário não forneça um nome no campo de busca, o Sistema deve retornar todas as entidades cadastradas |
+| E12-3 | O Secretário seleciona a entidade que deseja deletar e clica no botão deletar |
+| E12-4 | O Sistema deve abrir uma tela para que o Secretário confirme a deleção da entidade |
+| H13-1 | O Sistema deve permitir ao Secretário visualizar e imprimir relatórios de alunos, professores e entidades cadastrados no sistema |
+| H14-1 | O Sistema deve emitir a carteira de filiado após o cadastro (Requisitos E1 e E4) |
+| H14-2 | O Sistema deve emitir outras vias da carteira de filiado, caso o filiado solicite |
+| H14-3 | Somente serão emitidas outras vias da carteira de filiado em casos onde se comprove a perda, roubo ou ilegibilidade dos dados |
+| H15-1 | Permite a emissão de lista do filiados que fazem aniversário no mês corrente |
+| H15-2 | O Secretário pode também escolher o mês, do qual deseja obter a lista de aniversariantes |
 
 ***
 
