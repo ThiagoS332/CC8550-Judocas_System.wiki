@@ -29,7 +29,7 @@ Durante as entrevistas foram encontrados os seguites Stakeholders:
 
 ***
 
-# 2. RESTRIÇÕES 
+# 2. Restrições
 
 ## 2.1 Restrições de Equipe e Processo de Desenvolvimento 
 Uma restrição é o fato de a equipe ser formada por apenas dois desenvolvedores, que ficaram responsáveis tanto pela parte de projeto do sistema, quanto pela administração do banco de dados e pela implementação do sistema.
@@ -44,7 +44,7 @@ Deve-se preferencialmente optar pela utilização de um SGBD embarcado, evitando
 
 ***
 
-# 3. RISCOS 
+# 3. Riscos
 
 ## 3.1 Riscos Tecnológicos 
 O principal risco é a migração de dados, sujeita a conflitos de generalização (quando um atributo ou classe assume valor de muitos atributos ou representa várias classes em outro banco de dados) e conflitos de tipos de dados (um tipo de dado difere de outro tipo de dado do atributo com mesmo significado em outro banco de dados). A aplicação atual é totalmente baseada no Microsoft Access que é uma tecnologia proprietária. O Sistema proposto deverá utilizar um Sistema Gerenciador de Banco de Dados (SGBD) livre que melhor se adeque ao problema. As adaptações podem representar também riscos no que diz respeito ao prazo de entrega. 
