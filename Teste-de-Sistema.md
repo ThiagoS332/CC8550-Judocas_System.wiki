@@ -28,3 +28,9 @@ Temos um total de 2 testes para garantir que as funcionalidades de captura e atu
 Nessa classe testamos todos os métodos que um professor teria e os métodos da classe DAO. 
 
 Temos um total de 3 testes para garantir que as funcionalidades de captura e atualização de valores de uma classe Professor  e de uma dentro do Array DAO estejam funcionando, além das funcionalidades de salvar e remover informações no banco de dados.
+
+## Classe AlunoValidator
+
+Nessa classe testamos a classe AlunoValidator e todas as possíveis instâncias em que um campo não é preenchido corretamente pelo usuário.
+
+Temos um total de 34 testes para garantir que a o validador apenas aceite casos onde todas as informações do aluno estejam preenchidas.
