@@ -32,4 +32,7 @@ Observações:
 
 # Diagrama de Casos de Uso
 
+![image](https://user-images.githubusercontent.com/13428676/203890487-51e3d780-7268-464d-95d6-6689b773b38f.png)
+
+
 ![image](https://user-images.githubusercontent.com/13428676/201458312-0e133ff1-43ec-4747-9f11-6ca1a0531145.png)
